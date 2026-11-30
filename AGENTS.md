@@ -258,7 +258,11 @@ de entregarse: en castellano con `humanamente`, en inglés con
   `_data/`, `assets/`, `_config.yml`, `sitemap.xml`, `robots.txt`.
 - Backend: `backend/` (no se publica; está en `exclude`).
 - Conocimiento del proyecto: `docs/` (vault Obsidian, `docs/index.md`
-  es el MOC, `docs/log/` el registro por sesión).
+  es el MOC, `docs/log/` el registro por sesión). **Desde 2026-11-30
+  `docs/` es un repo git propio PRIVADO (`asosab/GrazePoint-vault`)**,
+  gitignored aquí — nada del vault vuelve al repo público. Commits del
+  vault se hacen dentro de `docs/` y van al remoto del vault; commits
+  del sitio van a `asosab/GrazePoint`.
 - Temporales y pruebas: `.tmp/` (gitignored). Nada suelto en la raíz.
 
 ## Git

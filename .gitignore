@@ -16,3 +16,10 @@ backend/.env
 .tmp/
 .DS_Store
 Thumbs.db
+
+# Vault privado (repo propio: asosab/GrazePoint-vault)
+docs/
+
+# Basura local
+node_modules/
+.playwright-mcp/
